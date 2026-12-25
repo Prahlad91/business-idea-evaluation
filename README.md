@@ -22,6 +22,7 @@ A system prompt that makes an AI assistant evaluate a business idea with sourced
 - Where the most value is added
 - Existing companies, with revenue and margins
 - Process, machinery, and unit economics
+- Current and planned government schemes, with subsidies, loan terms, and eligibility
 - Risks, entry barriers, and why more people aren't doing it
 - The key to success and what a high-margin version requires
 - A roadmap with budget, decision gates, and a break-even month
